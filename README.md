@@ -1,6 +1,10 @@
-# aero-cfd-wasm
+# 2D flow viewer
 
-Real-time browser CFD demo for flow over 2D aerodynamic shapes. A **Lattice-Boltzmann (D2Q9, BGK)** solver is implemented in header-only C++17, compiled to **WebAssembly**, and rendered with live velocity / density / vorticity fields plus AoA and Reynolds-number controls.
+[Open the interactive demo](https://sungjae-blog.vercel.app/aero-cfd/) · [Build and verify](#build--verify) · [Model limits](#limitations)
+
+Choose an airfoil and change its angle of attack while holding the Reynolds number fixed. Compare the speed field with the vorticity field. Speed shows where the flow accelerates, while vorticity highlights local rotation in the wake.
+
+The browser runs a C++17 lattice Boltzmann solver (D2Q9, BGK) compiled to WebAssembly. It displays velocity, density and vorticity as the simulation evolves.
 
 > **Project role / development approach**  
 > I defined the project scope, solver requirements, interfaces, verification checks, and browser integration goals. AI coding agents were used extensively during implementation; generated code was reviewed and iterated against the expected numerical behavior and smoke tests. This is a personal learning/engineering project, not a validated aerospace CFD tool.
